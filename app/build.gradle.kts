@@ -40,7 +40,9 @@ android {
 }
 
 dependencies {
+    //noinspection UseTomlInstead
     implementation("androidx.compose.material:material-icons-core:1.7.8")
+    //noinspection UseTomlInstead
     implementation("androidx.compose.material:material-icons-extended:1.7.8")
 
 
